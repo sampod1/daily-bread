@@ -91,6 +91,12 @@ a { color: inherit; }
   text-transform: uppercase;
   text-decoration: none;
 }
+/* taller tap area on phones without moving the text */
+.masthead__mark {
+  display: inline-block;
+  padding-block: .75rem;
+  margin-block: -.75rem;
+}
 .masthead__mark span,
 .colophon__mark span { color: var(--mustard); }
 
