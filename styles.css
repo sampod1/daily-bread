@@ -292,6 +292,15 @@ a { color: inherit; }
   letter-spacing: -.01em;
   text-wrap: balance;
 }
+/* closing mark matches the opening one; line-height 0 keeps it from pushing the lines apart */
+.pullquote__close {
+  font-size: 2.95em;
+  line-height: 0;
+  vertical-align: -.47em;
+  margin-left: .03em;
+  color: var(--mustard);
+}
+
 .pullquote figcaption {
   margin-top: 1.25rem;
   color: var(--taupe);
