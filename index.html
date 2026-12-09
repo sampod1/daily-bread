@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daily Bread: Chef Alan Wren and the BYX house table</title>
-  <meta name="description" content="Two graphics and a two-minute film on Chef Alan Wren, who cooks for the 75 brothers of Beta Upsilon Chi at UNC–Chapel Hill.">
+  <meta name="description" content="Chef Alan Wren left the restaurant world to put faith and family first. Now he cooks for the 75 brothers of Beta Upsilon Chi at UNC–Chapel Hill.">
   <meta name="theme-color" content="#1c130e">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,63 +33,88 @@
       </div>
     </section>
 
+    <section class="story" aria-labelledby="story-title">
+      <h2 id="story-title" class="story__title">Faith and family first</h2>
+      <p class="story__text">
+        Raised in the rugged countryside of lower Louisiana, Chef Alan Wren fell in love
+        with traditional southern cooking as a child. His passion made him the favorite
+        host of the local town’s barbecue, which eventually propelled him into a
+        full-blown culinary career. After leaving Louisiana, Chef Alan cooked anywhere he
+        could, from food trucks to high-end five-star restaurants, earning him the
+        reputation needed to open a restaurant of his own. Yet Chef Alan took a different
+        route entirely. Instead of seeking fame and fortune, he decided to settle down and
+        put faith and family at the top of his priorities. Repurposing his skill set,
+        Chef Alan now cooks for a bustling Christian fraternity of 75 boys, where he both
+        selflessly serves meals day after day and shares his practical wisdom on what it
+        means to be a man of God.
+      </p>
+    </section>
+
     <section id="graphics" class="courses" aria-label="The graphics">
 
-      <article class="course course--left">
+      <article class="course course--left" aria-labelledby="course-1">
         <header class="course__head">
           <span class="course__num" aria-hidden="true">1</span>
-          <p class="course__note">His life so far, from Louisiana to the BYX house.</p>
+          <div>
+            <h2 id="course-1" class="course__title">Louisiana roots, Carolina kitchen</h2>
+            <p class="course__note">His life so far, from Louisiana to the BYX house.</p>
+          </div>
         </header>
         <figure class="plate">
-          <button class="plate__open" type="button" data-full="assets/graphic-1.jpg" aria-label="View the timeline graphic larger">
+          <button class="plate__open" type="button" data-full="assets/graphic-1-1280.jpg" aria-label="View the timeline graphic larger">
             <img
               src="assets/graphic-1-1280.jpg"
-              srcset="assets/graphic-1-1280.jpg 1280w, assets/graphic-1.jpg 2560w"
-              sizes="(min-width: 1500px) 1320px, 92vw"
-              width="2560" height="1600"
+              width="1280" height="800"
               alt="Infographic titled “From Grandma’s stove to the BYX house.” A photo of Chef Alan Wren laughing in his kitchen sits beside a timeline: born in Louisiana; moves to Pittsboro, N.C., at age 12; as a child, caught sneaking cookies and cake, he is told to help cook or take out the trash and picks cooking; at 21 his first daughter is born and he spends about three years in fine-dining kitchens; around 2020 he takes the chef job at the Beta Upsilon Chi house to be there for his family; today he cooks lunch and dinner for a chapter of 75 men. Quote: “I realized I wanted to spend more time with her and watch her grow up.”">
           </button>
         </figure>
       </article>
 
-      <article class="course course--right">
+      <article class="course course--right" aria-labelledby="course-2">
         <header class="course__head">
           <span class="course__num" aria-hidden="true">2</span>
-          <p class="course__note">The house he cooks for, and the brothers who sit down at his table.</p>
+          <div>
+            <h2 id="course-2" class="course__title">One chef, 75 brothers</h2>
+            <p class="course__note">The house he cooks for, and the brothers who sit down at his table.</p>
+          </div>
         </header>
         <figure class="plate">
-          <button class="plate__open" type="button" data-full="assets/graphic-4.jpg" aria-label="View the Beta Upsilon Chi graphic larger">
+          <button class="plate__open" type="button" data-full="assets/graphic-4-1280.jpg" aria-label="View the Beta Upsilon Chi graphic larger">
             <img loading="lazy"
               src="assets/graphic-4-1280.jpg"
-              srcset="assets/graphic-4-1280.jpg 1280w, assets/graphic-4.jpg 2560w"
-              sizes="(min-width: 1500px) 1320px, 92vw"
-              width="2560" height="1600"
+              width="1280" height="800"
               alt="Infographic titled “Brothers Under Christ.” Beta Upsilon Chi is a Christian fraternity with a chapter at UNC–Chapel Hill. 1985: BYX founded at the University of Texas at Austin as a Christ-centered alternative to traditional fraternity life. 75: brothers in UNC’s chapter. 1: chef feeding all of them. A photo shows the white, two-story BYX house in Chapel Hill.">
           </button>
         </figure>
       </article>
 
+      <figure class="pullquote">
+        <blockquote>
+          <p>When you want to build a strong relationship, especially with a young set, a group of guys, food is the key.</p>
+        </blockquote>
+        <figcaption>Chef Alan Wren</figcaption>
+      </figure>
+
     </section>
 
     <section id="film" class="film" aria-labelledby="film-title">
-      <h2 id="film-title" class="film__title">Now hear it from the chef.</h2>
+      <div class="film__head">
+        <h2 id="film-title" class="film__title">Now hear it from the chef.</h2>
+        <p class="film__name"><cite>Daily Bread: An Interview with Chef Alan Wren</cite> <span>2 min 15 sec</span></p>
+      </div>
 
       <div class="screen">
-        <video id="interview" controls playsinline preload="metadata"
-               poster="assets/poster.jpg" width="1920" height="1080"
-               aria-label="Interview with Chef Alan Wren, 2 minutes 15 seconds">
-          <source src="assets/chef-alan-interview.mp4" type="video/mp4">
-          <p>This browser can’t play the film here.
-             <a href="assets/chef-alan-interview.mp4">Download the film (MP4, 80 MB)</a>.</p>
-        </video>
-        <button class="screen__play" type="button" id="play">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
-          <span>Play the film</span>
-        </button>
+        <iframe
+          src="https://www.youtube.com/embed/a62DpYF3wx8?rel=0"
+          title="Daily Bread: An Interview with Chef Alan Wren"
+          width="1920" height="1080"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
       </div>
-      <p class="screen__error" id="video-error" hidden>
-        The film didn’t load. Check that <code>assets/chef-alan-interview.mp4</code> sits next to this page,
-        or <a href="assets/chef-alan-interview.mp4">open the file directly</a>.
+      <p class="screen__fallback">
+        Video not showing? <a href="https://youtu.be/a62DpYF3wx8">Watch it on YouTube</a>.
       </p>
     </section>
 
@@ -100,13 +125,26 @@
         <h2 id="byline-name" class="byline__name">Sam Podgoreanu</h2>
         <p>
           This arrangement was shot and composed by Sam Podgoreanu, a sophomore studying
-          Data Science at UNC–Chapel Hill. A member of BYX and an aspiring chef himself,
+          data science at UNC–Chapel Hill. A member of BYX and an aspiring chef himself,
           Sam developed a close relationship with Chef Alan through sharing recipes and
           life stories. After witnessing firsthand how selflessly dedicated Chef Alan is
           to bringing joy to BYX, Sam decided to assemble this compilation to give him a
           small piece of the recognition he deserves.
         </p>
       </div>
+    </section>
+
+    <section id="sources" class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title" class="sources__title">Sources</h2>
+      <ul class="sources__list">
+        <li>Beta Upsilon Chi. “About BYX.” Accessed Dec. 9, 2026.
+          <a href="https://www.byx.org/about-byx/">byx.org/about-byx</a>.</li>
+        <li>Beta Upsilon Chi, Alpha Rho Chapter. “Chapter History.” University of North Carolina
+          at Chapel Hill. Accessed Dec. 9, 2026.
+          <a href="https://unc.byx.org/history">unc.byx.org/history</a>.</li>
+        <li><cite>The Holy Bible</cite>, King James Version. Matthew 6:11.</li>
+        <li>Wren, Alan. Interview by Sam Podgoreanu. Chapel Hill, N.C., Sept. 28, 2026.</li>
+      </ul>
     </section>
   </main>
 

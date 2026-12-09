@@ -1,13 +1,15 @@
 # Daily Bread
 
-A one-page site for Sam Podgoreanu's MEJO 121 project on Chef Alan Wren, the chef at
-UNC's Beta Upsilon Chi house. It presents two of the E3 infographics (the timeline and the
-BYX house), then scrolls down to the interview film, which plays on the page.
+A one-page site for Sam Podgoreanu's MEJO 121 digital story on Chef Alan Wren, the chef at
+UNC's Beta Upsilon Chi house. It opens with a summary, presents two of the E3 infographics
+(the timeline and the BYX house) and a pull quote, then the interview film embedded from
+YouTube, a short bio and a list of sources.
 
-## View it
+Live at https://sampod1.github.io/daily-bread/
 
-Double-click `index.html`, or run the local server (needed if you want to scrub
-through the film in every browser):
+## View it locally
+
+Double-click `index.html`, or run the local server:
 
 ```bash
 python3 tools/serve.py
@@ -20,29 +22,19 @@ Then open http://localhost:4173.
 | Path | What it is |
 | --- | --- |
 | `index.html`, `styles.css`, `script.js` | The site. No build step, no dependencies. |
-| `assets/graphic-1.jpg`, `assets/graphic-4.jpg` | E3 graphics 1 and 4 at 2560 px wide, plus 1280 px versions for small screens. File numbers match the E3 originals. |
-| `assets/chef-alan-interview.mp4` | The film, re-encoded from the 4K master to 1080p H.264 at about 4.7 Mbps (80 MB). |
-| `assets/poster.jpg` | The frame shown before the film plays. |
+| `assets/graphic-1-1280.jpg`, `assets/graphic-4-1280.jpg` | E3 graphics 1 and 4 at 1280 × 800, 72 dpi. File numbers match the E3 originals. |
 | `assets/sam.jpg` | Bio photo: square 800 px crop of `IMG_8657.jpeg`, metadata removed. |
-| `tools/encode.swift` | The script that made the web encode of the film. |
-| `tools/serve.py` | A small local server that supports video seeking. |
+| `tools/serve.py` | A small local server for previewing the site. |
 
-The original PNGs and the 4K master stay in the parent project folder (`E3/` and
-`Chef_Alan_Interview_Final.mp4`) and are not copied into this repository.
-
-## Rebuilding the assets
-
-```bash
-swift tools/encode.swift ../Chef_Alan_Interview_Final.mp4 assets/chef-alan-interview.mp4 4.5
-```
-
-```bash
-sips -s format jpeg -s formatOptions 88 -Z 2560 "../E3/1 - Chef Alan Timeline.png" --out assets/graphic-1.jpg
-```
+The film is embedded from YouTube (https://youtu.be/a62DpYF3wx8), not stored in this
+repository. The original PNGs and the 4K master stay in the parent project folder.
 
 ## Notes
 
 - Fonts (Gloock and Instrument Sans) load from Google Fonts. Offline, the page falls
   back to Georgia and Helvetica.
-- The film file is under GitHub's 100 MB per-file limit, so the repository can be
-  pushed and served from GitHub Pages as is.
+- Graphics are resized from the E3 PNGs with:
+
+```bash
+sips -s format jpeg -s formatOptions 80 -Z 1280 "../E3/1 - Chef Alan Timeline.png" --out assets/graphic-1-1280.jpg
+```

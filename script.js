@@ -1,7 +1,6 @@
-// Daily Bread: full-size graphic viewer and the film's play button.
+// Daily Bread: full-size graphic viewer.
 
 (() => {
-  // ----- full-size viewer -----
   const viewer = document.getElementById('viewer');
   const viewerImg = document.getElementById('viewer-img');
   const closeBtn = document.getElementById('viewer-close');
@@ -26,28 +25,4 @@
   viewer.addEventListener('click', (e) => {
     if (e.target === viewer || e.target === viewerImg) viewer.close();
   });
-
-  // ----- film -----
-  const video = document.getElementById('interview');
-  const play = document.getElementById('play');
-  const error = document.getElementById('video-error');
-
-  // until the film starts, the big play button is the only control on screen
-  video.controls = false;
-
-  play.addEventListener('click', () => {
-    video.controls = true;
-    const started = video.play();
-    if (started && typeof started.catch === 'function') {
-      started.catch(() => { /* the native controls remain available */ });
-    }
-    video.focus({ preventScroll: true });
-  });
-
-  // once the film has started, the native controls take over
-  video.addEventListener('play', () => { video.controls = true; play.hidden = true; });
-
-  const showError = () => { error.hidden = false; play.hidden = true; video.controls = true; };
-  video.addEventListener('error', showError);
-  video.querySelector('source').addEventListener('error', showError);
 })();
